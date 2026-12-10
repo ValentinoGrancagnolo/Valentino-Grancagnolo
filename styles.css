@@ -57,12 +57,13 @@ html {
     ======================= */
 
 .header {
-    position: sticky;
-    top: 0;
     width: 100%;
 }
 
 .navbar {
+    position: sticky;
+    top: 20px;
+    width: 100%;
     background-color: var(--body-color);
     max-width: 660px;
     margin: 20px auto;
@@ -73,6 +74,14 @@ html {
     gap: 24px;
     border-radius: 12px;
     border: 1px solid var(--border-color);
+
+    transition: max-width 0.3s ease, padding 0.3s ease, margin 0.3s ease;
+}
+
+.navbar.scrolled {
+    max-width: 560px;
+    padding: 12px 16px;
+    margin: 20px auto;
 }
 
 .logo {
