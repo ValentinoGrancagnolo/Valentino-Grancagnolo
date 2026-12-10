@@ -18,6 +18,9 @@ body {
     color: var(--text-color);
     font-family: 'Geist';
     -webkit-font-smoothing: antialiased;
+    background-image: radial-gradient(var(--border-color) 0.5px, transparent 1px); 
+    background-size: 40px 40px;
+    background-position: center;
 }
 
 html {
@@ -62,9 +65,8 @@ html {
 .navbar {
     background-color: var(--body-color);
     max-width: 660px;
-    height: 60px;
     margin: 20px auto;
-    padding: 0 24px;
+    padding: 20px;
     display: flex;
     align-items: center;
     justify-content: space-between;
