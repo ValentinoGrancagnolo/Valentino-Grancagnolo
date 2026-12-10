@@ -1,3 +1,6 @@
+/* ====== Reset ====== 
+    ======================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -6,20 +9,90 @@
     list-style: none;
 }
 
-:root {
-    display: flex;
-    flex-flow: column;
-    align-items: center;
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-}
 
 body {
     display: flex;
-    flex-direction: column;
+    justify-content: center;
     min-height: 100dvh;
+    background-color: var(--body-color);
+    color: var(--text-color);
     font-family: 'Geist';
     -webkit-font-smoothing: antialiased;
-    max-width: 660px;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/** ====== Variables ====== 
+    ======================= */
+
+:root {
+
+    /* Colors */
+    --primary-color: #e8e8e8;
+    --text-color: #a6a6a6;
+    --background-color: #2d2d2d;
+    --body-color: #0a0a0a;
+    --border-color: #2d2d2d;
+
+    /* Fonts */
+    --font-family: 'Geist', sans-serif; 
+    --font-weight: 400;
+    --h1-title: 32px;
+    --h2-title: 18px;
+    --p-text: 16px;
+    --letter-spacing: 0.5px;
+
+    /* Logo */
+    --logo-font-size: 16px;
+}
+
+
+/* ====== Styles ====== 
+    ======================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+}
+
+.navbar {
+    background-color: var(--body-color);
+    max-width: 660px;
+    height: 60px;
+    margin: 20px auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+}
+
+.logo {
+    font-family: var(--font-family);
+    font-size: var(--logo-font-size);
+    font-weight: var(--font-weight);
+    color: var(--primary-color);
+}
+
+.nav-links, a {
+    display: flex;
+    gap: 24px;
+    color: var(--text-color);
+    font-family: var(--font-family);
+}   
+
+h1 {
+    font-family: var(--font-family);
+    font-size: var(--h1-title);
+    font-weight: var(--font-weight);
+    letter-spacing: var(--letter-spacing);
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
