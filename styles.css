@@ -50,7 +50,7 @@ html {
     --letter-spacing: 0.5px;
 
     /* Logo */
-    --logo-font-size: 16px;
+    --logo-font-size: 18px;
 }
 
 
@@ -97,6 +97,7 @@ html {
     gap: 24px;
     color: var(--text-color);
     font-family: var(--font-family);
+    font-size: var(--p-text);
 }   
 
 h1 {
@@ -108,6 +109,10 @@ h1 {
     margin-bottom: 20px;
 }
 
+
+/* ====== Main Content ====== 
+    ======================= */
+
 .main-content {
     max-width: 660px;
     margin: 20px auto;
@@ -115,4 +120,14 @@ h1 {
     background-color: var(--background-color);
     border-radius: 12px;
     border: 1px solid var(--border-color);
+}
+
+.hero-img {
+    display: block;
+    width: calc(100% + 40px);
+    height: 250px;
+    object-fit: cover;
+    object-position: center 14%;
+    margin: -20px -20px 20px;
+    border-radius: 12px 12px 0 0;
 }
