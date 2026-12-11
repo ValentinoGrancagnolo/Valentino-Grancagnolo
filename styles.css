@@ -131,3 +131,26 @@ h1 {
     margin: -20px -20px 20px;
     border-radius: 12px 12px 0 0;
 }
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.hero-text {
+    width: 100%;
+}
+
+.social-links {
+    display: flex;
+    justify-content: flex-end;
+    height: 21px;
+    gap: 12px;
+    list-style: none;
+    margin: 9px 0 0;
+    padding: 0;
+    width: 50%;
+}
+
+
